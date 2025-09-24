@@ -1,70 +1,162 @@
-# Getting Started with Create React App
+# 🚀 Shivam Yadav - AI/ML Engineer Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive, and interactive portfolio showcasing AI/ML engineering expertise with an intelligent chatbot assistant.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+- 🤖 **AI Chatbot**: Interactive assistant for instant communication
+- 🎨 **Modern Design**: Clean, professional, and techie aesthetic
+- 🌙 **Dark/Light Mode**: Toggle between themes
+- 📱 **Responsive**: Works perfectly on all devices
+- ⚡ **Fast Loading**: Optimized performance with smooth animations
+- 🎯 **Interactive**: Engaging user experience with Framer Motion
 
-### `npm start`
+## 🛠️ Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Frontend**: React 18
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: React Icons
+- **Deployment**: GitHub Pages
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Quick Start
 
-### `npm test`
+### Prerequisites
+- Node.js 18+ 
+- npm or yarn
+- Git
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Installation
 
-### `npm run build`
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/shivam-portfolio.git
+   cd shivam-portfolio
+   ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. **Start development server**
+   ```bash
+   npm start
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+4. **Open your browser**
+   ```
+   http://localhost:3000
+   ```
 
-### `npm run eject`
+## 📦 Available Scripts
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- `npm start` - Start development server
+- `npm build` - Build for production
+- `npm test` - Run tests
+- `npm eject` - Eject from Create React App
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🌐 Deployment
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### GitHub Pages (Recommended)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+1. **Run the setup script**
+   ```powershell
+   .\github-setup.ps1
+   ```
 
-## Learn More
+2. **Enable GitHub Pages**
+   - Go to repository Settings
+   - Scroll to Pages section
+   - Source: Deploy from a branch
+   - Branch: main, Folder: / (root)
+   - Save
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+3. **Your portfolio will be live at**
+   ```
+   https://YOUR_USERNAME.github.io/shivam-portfolio
+   ```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Manual Deployment
 
-### Code Splitting
+1. **Build the project**
+   ```bash
+   npm run build
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+2. **Deploy the `build` folder** to your hosting provider
 
-### Analyzing the Bundle Size
+## 🤖 Chatbot Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+The AI chatbot can help visitors with:
+- 📋 Project inquiries and requirements
+- 💼 Job opportunity discussions
+- 📅 Meeting scheduling
+- 📧 Contact information
+- 🎯 Portfolio navigation
+- 💬 General questions
 
-### Making a Progressive Web App
+## 🎨 Customization
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Personal Information
+Update your details in:
+- `src/data/contact.js` - Contact information
+- `src/data/experience.js` - Work experience
+- `src/data/skills.js` - Technical skills
+- `src/data/projects.js` - Project portfolio
 
-### Advanced Configuration
+### Styling
+- Colors: `tailwind.config.js`
+- Components: `src/components/`
+- Sections: `src/components/sections/`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Chatbot
+- Configuration: `src/components/ui/ChatBot.jsx`
+- Responses: Update the `handleBotResponse` function
 
-### Deployment
+## 📁 Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```
+shivam-portfolio/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── sections/     # Page sections
+│   │   └── ui/          # Reusable UI components
+│   ├── data/            # Static data
+│   ├── hooks/           # Custom React hooks
+│   └── utils/           # Utility functions
+├── .gitignore
+├── github-setup.ps1     # GitHub deployment script
+└── README.md
+```
 
-### `npm run build` fails to minify
+## 🎯 Key Sections
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. **Hero**: Introduction with tech stack
+2. **About**: Professional summary and achievements
+3. **Experience**: Work history and education
+4. **Skills & Projects**: Technical expertise and featured work
+5. **Contact**: Multiple ways to get in touch + AI chatbot
+
+## 🚀 Performance Features
+
+- ⚡ Lazy loading components
+- 🎨 Smooth scroll animations
+- 📱 Mobile-first responsive design
+- 🌙 System theme detection
+- 🔄 Real-time chatbot interactions
+
+## 📞 Contact
+
+- **Email**: shivam.yadav@example.com
+- **LinkedIn**: [linkedin.com/in/shivamyadavv](https://linkedin.com/in/shivamyadavv)
+- **GitHub**: [github.com/shivamyadavv](https://github.com/shivamyadavv)
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+**Built with ❤️ by Shivam Yadav**
