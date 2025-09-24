@@ -151,7 +151,7 @@ shivam-portfolio/
 
 - **Email**: shivam.yadav@example.com
 - **LinkedIn**: [linkedin.com/in/shivamyadavv](https://linkedin.com/in/shivamyadavv)
-- **GitHub**: [github.com/shivamyadavv](https://github.com/shivamyadavv)
+- **GitHub**: [https://github.com/shivamyadavv](https://github.com/glichy-gem)
 
 ## 📄 License
 
